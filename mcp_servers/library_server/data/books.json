@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "category": "Computer Science",
+    "available_copies": 3,
+    "location": "Shelf A-12"
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Software Engineering",
+    "available_copies": 1,
+    "location": "Shelf B-04"
+  },
+  {
+    "id": 3,
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz",
+    "category": "Database",
+    "available_copies": 0,
+    "location": "Shelf C-09"
+  },
+  {
+    "id": 4,
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell and Peter Norvig",
+    "category": "Artificial Intelligence",
+    "available_copies": 2,
+    "location": "Shelf AI-02"
+  },
+  {
+    "id": 5,
+    "title": "Computer Networks",
+    "author": "Andrew S. Tanenbaum",
+    "category": "Networking",
+    "available_copies": 4,
+    "location": "Shelf N-07"
+  }
+]

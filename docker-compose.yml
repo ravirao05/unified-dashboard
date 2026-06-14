@@ -1,0 +1,57 @@
+services:
+  library-server:
+    build: ./mcp_servers/library_server
+    container_name: campus-library-server
+    ports:
+      - "8011:8011"
+
+  cafeteria-server:
+    build: ./mcp_servers/cafeteria_server
+    container_name: campus-cafeteria-server
+    ports:
+      - "8012:8012"
+
+  events-server:
+    build: ./mcp_servers/events_server
+    container_name: campus-events-server
+    ports:
+      - "8013:8013"
+
+  academics-server:
+    build: ./mcp_servers/academics_server
+    container_name: campus-academics-server
+    ports:
+      - "8014:8014"
+
+  backend:
+    build: ./backend
+    container_name: campus-backend
+    ports:
+      - "8000:8000"
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-llama-3.3-70b-versatile}
+      LIBRARY_SERVER_URL: http://library-server:8011
+      CAFETERIA_SERVER_URL: http://cafeteria-server:8012
+      EVENTS_SERVER_URL: http://events-server:8013
+      ACADEMICS_SERVER_URL: http://academics-server:8014
+      FRONTEND_ORIGIN: http://localhost:5173
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-change-this-jwt-secret-key-for-production}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-1440}
+      DATABASE_URL: sqlite:///./data/campus_auth.db
+    depends_on:
+      - library-server
+      - cafeteria-server
+      - events-server
+      - academics-server
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: http://localhost:8000
+    container_name: campus-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend

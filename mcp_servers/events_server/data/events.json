@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "AI Workshop",
+    "date": "2026-06-15",
+    "time": "3:00 PM",
+    "venue": "Seminar Hall 1",
+    "club": "Tech Club",
+    "description": "Hands-on session on building AI assistants using LLM APIs."
+  },
+  {
+    "id": 2,
+    "title": "Web Development Bootcamp",
+    "date": "2026-06-16",
+    "time": "11:00 AM",
+    "venue": "Lab 204",
+    "club": "Coding Club",
+    "description": "React and FastAPI full-stack project building session."
+  },
+  {
+    "id": 3,
+    "title": "Campus Tech Fest Orientation",
+    "date": "2026-06-18",
+    "time": "4:30 PM",
+    "venue": "Main Auditorium",
+    "club": "Student Council",
+    "description": "Orientation for volunteers and participants."
+  },
+  {
+    "id": 4,
+    "title": "Hackathon Registration Deadline",
+    "date": "2026-06-20",
+    "time": "11:59 PM",
+    "venue": "Online",
+    "club": "Innovation Cell",
+    "description": "Last date to register for the 24-hour campus hackathon."
+  }
+]

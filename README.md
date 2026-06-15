@@ -4,6 +4,8 @@ A full-stack campus dashboard built with **React.js** and **Python FastAPI**. St
 
 The project follows the problem statement architecture: the dashboard does **not** combine every campus source into one giant database. Instead, every campus domain runs as an independent MCP-style server, and the FastAPI backend gateway routes the authenticated student's query to the correct source server.
 
+**Deployed Application link** - [https://unified-dashboard-virid.vercel.app](url)
+
 ## Main Features
 
 - Student registration and login
